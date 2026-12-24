@@ -1,0 +1,279 @@
+<svg
+  width="780"
+  height="641"
+  viewBox="0 0 780 641"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- WHITE BACKGROUND -->
+  <rect width="780" height="641" fill="white"/>
+
+  <!-- Technical guide circles -->
+  <g opacity="0.35" stroke="#E8E8E8" stroke-width="1">
+    <circle cx="470" cy="300" r="190"/>
+    <circle cx="470" cy="300" r="125"/>
+    <circle cx="470" cy="300" r="70"/>
+
+    <path d="M280 300H660"/>
+    <path d="M470 110V490"/>
+  </g>
+
+  <!-- Fine construction lines -->
+  <g opacity="0.22" stroke="#D9D9D9" stroke-width="1">
+    <path d="M95 205L680 205"/>
+    <path d="M120 430L690 430"/>
+    <path d="M180 120L600 520"/>
+    <path d="M190 500L620 105"/>
+  </g>
+
+  <!-- TOP LEFT: LONG SHAFT -->
+  <g stroke="#D4D4D4" stroke-width="3" stroke-linejoin="round">
+    <path d="
+      M43 139
+      L94 131
+      L377 109
+      L394 116
+      L388 137
+      L105 161
+      L51 169
+      Z
+    "/>
+
+    <!-- shaft end -->
+    <path d="M43 139L43 169L51 177L61 174L61 136Z"/>
+    <path d="M95 131L95 160"/>
+    <path d="M377 109L377 140"/>
+  </g>
+
+  <!-- TOP CENTER: SMALL SHAFT -->
+  <g stroke="#D8D8D8" stroke-width="3" stroke-linejoin="round">
+    <path d="M384 77H699"/>
+    <path d="M384 77V93H699V77"/>
+    <path d="M398 77V93"/>
+    <path d="M490 77V93"/>
+    <path d="M602 77V93"/>
+    <path d="M699 77L708 82V89L699 93"/>
+    <path d="M422 73V97"/>
+    <path d="M611 73V97"/>
+  </g>
+
+  <!-- UPPER RIGHT: MACHINED CAP -->
+  <g stroke="#D5D5D5" stroke-width="3" stroke-linejoin="round">
+    <path d="
+      M601 112
+      L629 102
+      L668 129
+      L658 151
+      L623 143
+      Z
+    "/>
+    <ellipse cx="637" cy="129" rx="27" ry="12" transform="rotate(28 637 129)"/>
+    <path d="M622 143L610 165L645 181L658 151"/>
+    <ellipse cx="628" cy="153" rx="16" ry="8" transform="rotate(28 628 153)"/>
+  </g>
+
+  <!-- UPPER RIGHT: CYLINDRICAL COMPONENT -->
+  <g stroke="#D2D2D2" stroke-width="3" stroke-linejoin="round">
+    <path d="
+      M661 187
+      L708 178
+      L744 203
+      L734 236
+      L686 247
+      L650 221
+      Z
+    "/>
+
+    <ellipse cx="710" cy="212" rx="31" ry="24" transform="rotate(28 710 212)"/>
+    <ellipse cx="710" cy="212" rx="18" ry="14" transform="rotate(28 710 212)"/>
+    <path d="M650 221L650 242L685 267L734 255L734 236"/>
+  </g>
+
+  <!-- UPPER LEFT: ANGLED COMPONENT -->
+  <g stroke="#D3D3D3" stroke-width="3" stroke-linejoin="round">
+    <path d="
+      M226 190
+      L281 163
+      L319 178
+      L337 213
+      L306 237
+      L267 220
+      Z
+    "/>
+
+    <ellipse cx="281" cy="199" rx="23" ry="13" transform="rotate(38 281 199)"/>
+    <path d="M306 237L342 269"/>
+    <path d="M337 213L375 241"/>
+  </g>
+
+  <!-- LEFT ANGLED ROD -->
+  <g stroke="#D1D1D1" stroke-width="3" stroke-linecap="round">
+    <path d="M95 314L224 237"/>
+    <path d="M94 314L86 322"/>
+    <path d="M224 237L244 226"/>
+    <circle cx="88" cy="320" r="9"/>
+  </g>
+
+  <!-- CENTRAL CONNECTING ROD / ENGINE PART -->
+  <g stroke="#D0D0D0" stroke-width="3" stroke-linejoin="round">
+    <path d="
+      M183 345
+      L264 328
+      L351 296
+      L424 274
+      L491 271
+      L542 292
+      L592 311
+      L606 329
+      L596 348
+      L535 348
+      L488 335
+      L427 338
+      L352 351
+      L276 371
+      L198 382
+      Z
+    "/>
+
+    <!-- central big opening -->
+    <path
+      d="
+        M353 309
+        C378 292 413 289 439 304
+        C457 315 459 339 439 351
+        C414 366 378 363 357 349
+        C339 337 337 320 353 309Z
+      "
+    />
+
+    <ellipse cx="401" cy="327" rx="43" ry="29"/>
+  </g>
+
+  <!-- CENTRAL RIGHT SHAFT -->
+  <g stroke="#D0D0D0" stroke-width="3" stroke-linejoin="round">
+    <path d="
+      M491 271
+      L565 268
+      L598 284
+      L603 301
+      L588 313
+      L542 307
+      L491 296
+      Z
+    "/>
+
+    <path d="M603 301L675 286"/>
+    <path d="M675 286L696 292L697 310L678 316L675 286"/>
+    <path d="M697 292L712 287"/>
+  </g>
+
+  <!-- LARGE CENTER BEARING -->
+  <g stroke="#D5D5D5" stroke-width="3">
+    <circle cx="468" cy="173" r="39"/>
+    <circle cx="468" cy="173" r="27"/>
+    <circle cx="468" cy="173" r="12"/>
+
+    <!-- bearing details -->
+    <circle cx="468" cy="142" r="5"/>
+    <circle cx="494" cy="157" r="5"/>
+    <circle cx="498" cy="187" r="5"/>
+    <circle cx="468" cy="204" r="5"/>
+    <circle cx="441" cy="188" r="5"/>
+    <circle cx="441" cy="158" r="5"/>
+  </g>
+
+  <!-- SMALL CYLINDER / PISTON -->
+  <g stroke="#D1D1D1" stroke-width="3" stroke-linejoin="round">
+    <ellipse cx="317" cy="391" rx="22" ry="13"/>
+    <path d="M295 391V428"/>
+    <path d="M339 391V428"/>
+    <ellipse cx="317" cy="428" rx="22" ry="13"/>
+    <path d="M299 428L299 449L335 449L335 428"/>
+  </g>
+
+  <!-- LOWER LEFT VERTICAL VALVE -->
+  <g stroke="#D0D0D0" stroke-width="3" stroke-linejoin="round">
+    <path d="M77 250H99V465H77Z"/>
+    <ellipse cx="88" cy="250" rx="11" ry="6"/>
+    <path d="M77 465L60 487"/>
+    <path d="M99 465L116 487"/>
+    <ellipse cx="88" cy="487" rx="28" ry="10"/>
+    <path d="M60 487V500"/>
+    <path d="M116 487V500"/>
+  </g>
+
+  <!-- LOWER CENTER LONG ROD -->
+  <g stroke="#D2D2D2" stroke-width="3" stroke-linejoin="round">
+    <path d="
+      M144 461
+      L590 420
+      L596 441
+      L151 493
+      Z
+    "/>
+
+    <!-- left end -->
+    <ellipse cx="151" cy="477" rx="32" ry="16"/>
+    <ellipse cx="151" cy="477" rx="16" ry="8"/>
+
+    <!-- right end -->
+    <path d="M590 420L676 412L680 433L596 441"/>
+    <path d="M646 416L650 437"/>
+  </g>
+
+  <!-- LOWER SHAFT -->
+  <g stroke="#D0D0D0" stroke-width="3" stroke-linejoin="round">
+    <path d="
+      M192 525
+      L650 475
+      L658 493
+      L205 545
+      Z
+    "/>
+
+    <ellipse cx="205" cy="535" rx="29" ry="14"/>
+    <ellipse cx="205" cy="535" rx="14" ry="7"/>
+
+    <path d="M650 475L691 470L696 487L658 493"/>
+    <path d="M670 473L675 490"/>
+  </g>
+
+  <!-- SMALL FASTENERS -->
+  <g stroke="#D0D0D0" stroke-width="3">
+    <circle cx="237" cy="423" r="15"/>
+    <circle cx="237" cy="423" r="6"/>
+
+    <path d="M236 400L249 407L249 422L236 430L223 422L223 407Z"/>
+
+    <circle cx="566" cy="384" r="17"/>
+    <circle cx="566" cy="384" r="7"/>
+
+    <path d="M553 365L567 359L580 368L580 383L567 391L553 384Z"/>
+  </g>
+
+  <!-- SMALL BOLTS -->
+  <g stroke="#D4D4D4" stroke-width="3">
+    <path d="M125 407L138 399L151 407L151 422L138 430L125 422Z"/>
+    <circle cx="138" cy="414" r="5"/>
+
+    <path d="M620 350L633 343L646 350L646 365L633 372L620 365Z"/>
+    <circle cx="633" cy="357" r="5"/>
+  </g>
+
+  <!-- CROSSHAIR -->
+  <g opacity="0.25" stroke="#D8BFCF" stroke-width="1">
+    <path d="M470 120V355"/>
+    <path d="M350 238H590"/>
+    <circle cx="470" cy="238" r="85"/>
+  </g>
+
+  <!-- SMALL TECHNICAL DOTS -->
+  <g fill="#D8D8D8">
+    <circle cx="165" cy="190" r="3"/>
+    <circle cx="204" cy="170" r="3"/>
+    <circle cx="604" cy="114" r="3"/>
+    <circle cx="690" cy="350" r="3"/>
+    <circle cx="180" cy="400" r="3"/>
+    <circle cx="610" cy="455" r="3"/>
+  </g>
+</svg>
