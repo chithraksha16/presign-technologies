@@ -89,7 +89,7 @@ export default function Footer() {
         >
           <motion.div variants={fadeUp}>
             <Link href="/" className="inline-flex items-center gap-3">
-              <Image src="/logo.png" alt="" width={70} height={50} className="h-12 w-auto" />
+              <Image src="/presign-logo.webp" alt="" width={70} height={50} className="h-12 w-auto" />
               <span className={`${dmSans.className} text-lg leading-tight text-white`}>
                 Presign
                 <br />
