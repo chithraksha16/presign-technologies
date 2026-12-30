@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import type { ReactNode } from "react";
+import { useState,useEffect, type ReactNode } from "react";
 import { DM_Sans, Manrope } from "next/font/google";
 import { motion, MotionConfig, type Variants } from "framer-motion";
 import { FaFacebookF, FaInstagram, FaXTwitter, FaYoutube } from "react-icons/fa6";
@@ -74,6 +74,12 @@ function LinkColumn({ title, links }: { title: string; links: string[][] }) {
 }
 
 export default function Footer() {
+ const [year, setYear] = useState<number | null>(null);
+
+useEffect(() => {
+  setYear(new Date().getFullYear());
+}, []);
+
   return (
     <MotionConfig reducedMotion="user">
       <footer className={`${manrope.className} relative overflow-hidden bg-[#090d15] text-sm text-slate-300`}>
@@ -136,7 +142,7 @@ export default function Footer() {
         </motion.div>
 
         <div className="relative mx-auto max-w-7xl border-t border-white/10 px-6 py-8 text-center text-xs text-slate-500">
-          © {new Date().getFullYear()} Presign Technologies. Engineered for precision. Built for performance.
+          © {year ?? "2026"} Presign Technologies. Engineered for precision. Built for performance.
         </div>
       </footer>
     </MotionConfig>
