@@ -7,9 +7,12 @@ import { motion, MotionConfig, useMotionValue, useReducedMotion, useSpring } fro
 import Clients from "@/components/Clients";
 import WhoWeAre from "@/components/WhoWeAre";
 import WhatWeDo from "@/components/WhatWeDo";
+import HowWeWork from "@/components/HowWeWork"
+import WhatWeBuild from "@/components/WhatWeBuild";
 
 const dmSans = DM_Sans({ subsets: ["latin"], weight: "700" });
 const manrope = Manrope({ subsets: ["latin"], weight: ["300", "400", "600"] });
+
 
 // Put your photo in /public and set its name here.
 const IMAGE = "/presign-hero.webp";
@@ -133,6 +136,12 @@ export default function Home() {
    </section>
    <section>
     <WhatWeDo/>
+   </section>
+   <section>
+    <WhatWeBuild/>
+   </section>
+   <section>
+    <HowWeWork/>
    </section>
     </>
   );

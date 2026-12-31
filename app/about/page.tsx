@@ -1,5 +1,6 @@
 "use client";
 
+import Faq from "@/components/Faq";
 import { motion, useReducedMotion } from "framer-motion";
 import type { ReactNode } from "react";
 
@@ -538,6 +539,11 @@ export default function AboutPage() {
             </div>
           </Reveal>
         </div>
+
+      <div>
+        <Faq/>
+      </div>
+
 
         {/* Bottom line */}
         <div className="h-0.5 bg-linear-to-r from-[#F26A1B] via-[#F26A1B]/50 to-transparent" />
