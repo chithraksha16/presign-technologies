@@ -81,7 +81,7 @@ function Eyebrow({
     >
       <span
         className={`h-px w-6 ${
-          light ? "bg-[#F26A1B]" : "bg-[#F26A1B]"
+          light ? "bg-[#1e90ff]" : "bg-[#1e90ff]"
         }`}
       />
 
@@ -245,7 +245,7 @@ export default function AboutPage() {
             </Reveal>
 
             <Reveal className="lg:col-span-4 lg:flex lg:items-end" delay={0.1}>
-              <div className="border-l border-[#F26A1B] pl-5 lg:mb-1">
+              <div className="border-l border-[#1e90ff] pl-5 lg:mb-1">
                 <p className="max-w-sm text-[11px] leading-[1.8] text-white/55 sm:text-xs">
                   Presign Technologies provides engineering and manufacturing
                   solutions across sheet metal, machine components, structural
@@ -271,7 +271,7 @@ export default function AboutPage() {
         </div>
 
         {/* Accent line */}
-        <div className="h-0.5 w-full bg-linear-to-r from-[#F26A1B] via-[#F26A1B]/60 to-transparent" />
+        <div className="h-0.5 w-full bg-linear-to-r from-[#1e90ff] via-[#1e90ff]/60 to-transparent" />
       </section>
 
       {/* =====================================================
@@ -353,7 +353,7 @@ export default function AboutPage() {
               <div className="lg:col-span-9">
                 <h2 className="max-w-4xl text-[clamp(2rem,4vw,3.8rem)] font-medium leading-[1.03] tracking-[-0.045em]">
                   Make Every Engineering Requirement a{" "}
-                  <span className="text-[#F26A1B]">
+                  <span className="text-[#1e90ff]">
                     More Assured Experience.
                   </span>
                 </h2>
@@ -405,7 +405,7 @@ export default function AboutPage() {
             <Reveal>
               <article className="group relative min-h-75 border-b border-[#D9D9D5] bg-[#121416] p-7 text-white sm:p-9 md:border-b-0 md:border-r">
                 <div className="flex items-center justify-between">
-                  <span className="text-[9px] font-medium uppercase tracking-[0.2em] text-[#F26A1B]">
+                  <span className="text-[9px] font-medium uppercase tracking-[0.2em] text-[#1e90ff]">
                     Vision
                   </span>
 
@@ -423,7 +423,7 @@ export default function AboutPage() {
                   </p>
                 </div>
 
-                <span className="absolute bottom-0 left-0 h-0.5 w-0 bg-[#F26A1B] transition-all duration-500 group-hover:w-full" />
+                <span className="absolute bottom-0 left-0 h-0.5 w-0 bg-[#1e90ff] transition-all duration-500 group-hover:w-full" />
               </article>
             </Reveal>
 
@@ -431,7 +431,7 @@ export default function AboutPage() {
             <Reveal delay={0.08}>
               <article className="group relative min-h-75 bg-white p-7 sm:p-9">
                 <div className="flex items-center justify-between">
-                  <span className="text-[9px] font-medium uppercase tracking-[0.2em] text-[#F26A1B]">
+                  <span className="text-[9px] font-medium uppercase tracking-[0.2em] text-[#1e90ff]">
                     Mission
                   </span>
 
@@ -450,7 +450,7 @@ export default function AboutPage() {
                   </p>
                 </div>
 
-                <span className="absolute bottom-0 left-0 h-0.5 w-0 bg-[#F26A1B] transition-all duration-500 group-hover:w-full" />
+                <span className="absolute bottom-0 left-0 h-0.5 w-0 bg-[#1e90ff] transition-all duration-500 group-hover:w-full" />
               </article>
             </Reveal>
           </div>
@@ -486,7 +486,7 @@ export default function AboutPage() {
                   className="group relative min-h-70 border-l border-white/10 p-6 first:border-l-0"
                 >
                   <div className="flex items-center justify-between">
-                    <div className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-white/65 transition-colors duration-300 group-hover:border-[#F26A1B] group-hover:text-[#F26A1B]">
+                    <div className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-white/65 transition-colors duration-300 group-hover:border-[#1e90ff] group-hover:text-[#1e90ff]">
                       {value.icon}
                     </div>
 
@@ -503,7 +503,7 @@ export default function AboutPage() {
                     </p>
                   </div>
 
-                  <span className="absolute bottom-0 left-0 h-px w-0 bg-[#F26A1B] transition-all duration-500 group-hover:w-full" />
+                  <span className="absolute bottom-0 left-0 h-px w-0 bg-[#1e90ff] transition-all duration-500 group-hover:w-full" />
                 </article>
               ))}
             </div>
@@ -546,7 +546,7 @@ export default function AboutPage() {
 
 
         {/* Bottom line */}
-        <div className="h-0.5 bg-linear-to-r from-[#F26A1B] via-[#F26A1B]/50 to-transparent" />
+        <div className="h-0.5 bg-linear-to-r from-[#1e90ff] via-[#1e90ff]/50 to-transparent" />
       </section>
     </main>
   );

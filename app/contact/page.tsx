@@ -8,12 +8,12 @@ import { LuClock, LuMail, LuMapPin, LuPhone } from "react-icons/lu";
 const dmSans = DM_Sans({ subsets: ["latin"], weight: ["700"] });
 const manrope = Manrope({ subsets: ["latin"], weight: ["400", "600"] });
 
-const EMAIL = "info@presigntechnologies.com";
+const EMAIL = "presigntechn@gmail.com";
 const ADDRESS = "Peenya, Bengaluru, Karnataka 560058";
 
 const CARDS = [
   { Icon: LuMail, title: "Email", text: EMAIL, href: `mailto:${EMAIL}` },
-  { Icon: LuPhone, title: "Phone", text: "+91 98765 43210", href: "tel:+919876543210" },
+  { Icon: LuPhone, title: "Phone", text: "+91 86601 00332", href: "tel:+918660100332" },
   { Icon: LuMapPin, title: "Location", text: ADDRESS, href: `https://maps.google.com/?q=${encodeURIComponent(ADDRESS)}` },
   { Icon: LuClock, title: "Working days", text: "Monday – Saturday, 9:00 AM – 6:00 PM. Sunday closed." },
 ];

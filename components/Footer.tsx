@@ -37,8 +37,8 @@ const SERVICES = [
 ].map((name) => [name, "/services"]);
 
 const CONTACT = [
-  { Icon: LuMail, text: "info@presigntechnologies.com", href: "mailto:info@presigntechnologies.com" },
-  { Icon: LuPhone, text: "+91 98765 43210", href: "tel:+919876543210" },
+  { Icon: LuMail, text: "presigntech@gmail.com", href: "mailto:presigntech@gmail.com" },
+  { Icon: LuPhone, text: "+91 86601 00332", href: "tel:+918660100332" },
   { Icon: LuMapPin, text: "Peenya, Bengaluru, Karnataka 560058" },
 ];
 
