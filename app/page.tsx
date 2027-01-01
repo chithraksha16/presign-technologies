@@ -9,6 +9,7 @@ import WhoWeAre from "@/components/WhoWeAre";
 import WhatWeDo from "@/components/WhatWeDo";
 import HowWeWork from "@/components/HowWeWork"
 import WhatWeBuild from "@/components/WhatWeBuild";
+import Capabilities from "@/components/Capabilities";
 
 const dmSans = DM_Sans({ subsets: ["latin"], weight: "700" });
 const manrope = Manrope({ subsets: ["latin"], weight: ["300", "400", "600"] });
@@ -139,6 +140,9 @@ export default function Home() {
    </section>
    <section>
     <WhatWeBuild/>
+   </section>
+   <section>
+    <Capabilities/>
    </section>
    <section>
     <HowWeWork/>
