@@ -28,32 +28,32 @@ const manrope = Manrope({
 const SERVICES = [
   {
     title: "Sheet metal components",
-    img: "presign-hero.webp",
+    img: "Sheetmetal-components.webp",
     text: "We design and manufacture precision sheet metal components, including brackets, enclosures, panels, covers and custom-formed parts. From individual components to fabricated assemblies, our solutions are developed around your drawings, dimensions and application requirements.",
   },
   {
     title: "Machine components & guards",
-    img: "machine-guard.webp",
+    img: "Machine-guards.webp",
     text: "We manufacture machine components, protective guards, telescopic covers and customized safety enclosures for industrial machinery. Our solutions are designed to suit machine configurations, improve equipment protection and support reliable day-to-day operations. Installation and fitting support are also available.",
   },
   {
     title: "Pharma components",
-    img: "pharma.webp",
+    img: "Pharma-components.webp",
     text: "We manufacture and supply customized components for pharmaceutical industry applications. From equipment-related sheet metal parts to fabricated components, we focus on accurate manufacturing, functional design and meeting the specifications provided for each project.",
   },
   {
     title: "Material handling equipment",
-    img: "trolley.webp",
+    img: "Trollys.webp",
     text: "We design and manufacture practical material handling solutions, including industrial trolleys, transport carts and customized handling equipment. Each solution is developed around workplace requirements, material movement needs and operational convenience to support efficient shop-floor activities.",
   },
   {
     title: "Jigs, fixtures & custom design",
-    img: "design.webp",
+    img: "Fixtures-jigs.webp",
     text: "We develop customized jigs, fixtures and engineering solutions based on specific production and machining requirements. From concept development and design to fabrication, our approach focuses on functional accuracy, repeatability and simplifying manufacturing operations.",
   },
   {
     title: "Turning centre doors",
-    img: "turning-doors.webp",
+    img: "CNC-turning-doors.webp",
     text: "We provide newly manufactured and customized doors for CNC turning centres and industrial machines. Designed around machine dimensions and application requirements, these doors offer a practical replacement solution while supporting machine enclosure and operator protection.",
   },
 ];

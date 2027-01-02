@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import type { SVGProps } from "react";
 
 const NAVY = "#0f172a";
-const ORANGE = "#f97316";
+const BLUE = "#2f8fe8";
 
 const svgBase = {
   viewBox: "0 0 48 48",
@@ -21,8 +21,8 @@ function UnderstandIcon(props: SVGProps<SVGSVGElement>) {
     <svg {...svgBase} {...props} aria-hidden>
       <rect x="10" y="6" width="22" height="34" rx="3" stroke={NAVY} />
       <path d="M16 15h10M16 21h10M16 27h6" stroke={NAVY} />
-      <circle cx="32" cy="32" r="6" fill="white" stroke={ORANGE} />
-      <path d="M36.5 36.5 42 42" stroke={ORANGE} />
+      <circle cx="32" cy="32" r="6" fill="white" stroke={BLUE} />
+      <path d="M36.5 36.5 42 42" stroke={BLUE} />
     </svg>
   );
 }
@@ -43,7 +43,7 @@ function EngineerIcon(props: SVGProps<SVGSVGElement>) {
         />
       ))}
       <circle cx="24" cy="24" r="12" fill="white" stroke={NAVY} />
-      <circle cx="24" cy="24" r="4.5" stroke={ORANGE} />
+      <circle cx="24" cy="24" r="4.5" stroke={BLUE} />
     </svg>
   );
 }
@@ -52,9 +52,9 @@ function ManufactureIcon(props: SVGProps<SVGSVGElement>) {
   return (
     <svg {...svgBase} {...props} aria-hidden>
       <path d="M6 40V22l11 6v-6l11 6V8h10v32z" stroke={NAVY} />
-      <rect x="9" y="33" width="3.5" height="3" rx="0.5" stroke={ORANGE} strokeWidth={1.5} />
-      <rect x="16" y="33" width="3.5" height="3" rx="0.5" stroke={ORANGE} strokeWidth={1.5} />
-      <rect x="23" y="33" width="3.5" height="3" rx="0.5" stroke={ORANGE} strokeWidth={1.5} />
+      <rect x="9" y="33" width="3.5" height="3" rx="0.5" stroke={BLUE} strokeWidth={1.5} />
+      <rect x="16" y="33" width="3.5" height="3" rx="0.5" stroke={BLUE} strokeWidth={1.5} />
+      <rect x="23" y="33" width="3.5" height="3" rx="0.5" stroke={BLUE} strokeWidth={1.5} />
     </svg>
   );
 }
@@ -64,8 +64,8 @@ function DeliverIcon(props: SVGProps<SVGSVGElement>) {
     <svg {...svgBase} {...props} aria-hidden>
       <path d="M22 5 38 13v16L22 37 6 29V13z" stroke={NAVY} />
       <path d="M6 13l16 8 16-8M22 21v16" stroke={NAVY} />
-      <circle cx="37" cy="36" r="8" fill="white" stroke={ORANGE} />
-      <path d="m33 36 3 3 5-6" stroke={ORANGE} />
+      <circle cx="37" cy="36" r="8" fill="white" stroke={BLUE} />
+      <path d="m33 36 3 3 5-6" stroke={BLUE} />
     </svg>
   );
 }
@@ -136,8 +136,8 @@ export default function ProcessSection() {
           className="max-w-3xl"
         >
           <div className="flex items-center gap-4">
-            <span className="h-0.5 w-10 bg-orange-500 sm:w-12" />
-            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-orange-500 sm:text-sm">
+            <span className="h-0.5 w-10 bg-[#2f8fe8] sm:w-12" />
+            <p className="text-xs font-semibold uppercase tracking-[0.3em] text-[#2f8fe8] sm:text-sm">
               How We Work
             </p>
           </div>
@@ -172,7 +172,7 @@ export default function ProcessSection() {
                 className="group relative flex pl-16 sm:pl-0 sm:pt-7"
               >
                 {/* number circle */}
-                <div className="absolute left-0 top-4 z-10 flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-sm font-semibold text-slate-900 shadow-[0_6px_18px_-6px_rgba(15,23,42,0.2)] transition-colors duration-300 group-hover:border-orange-400 group-hover:text-orange-600 sm:left-1/2 sm:top-0 sm:h-14 sm:w-14 sm:-translate-x-1/2 sm:text-base">
+                <div className="absolute left-0 top-4 z-10 flex h-11 w-11 items-center justify-center rounded-full border border-neutral-200 bg-white text-sm font-semibold text-slate-900 shadow-[0_6px_18px_-6px_rgba(15,23,42,0.2)] transition-colors duration-300 group-hover:border-[#2f8fe8] group-hover:text-[#2f8fe8] sm:left-1/2 sm:top-0 sm:h-14 sm:w-14 sm:-translate-x-1/2 sm:text-base">
                   {number}
                 </div>
 
